@@ -80,11 +80,6 @@ select:focus-visible {
   padding-right: clamp(1.25rem, 5vw, 6rem);
 }
 
-/* Custom cursor - hidden by default, enabled via JS on fine-pointer devices */
-.cursor-none-desktop {
-  cursor: none;
-}
-
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;

@@ -4,7 +4,6 @@ import "./globals.css";
 import { ThemeProvider, themeInitScript } from "@/components/ThemeProvider";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
-import CustomCursor from "@/components/CustomCursor";
 import LoadingScreen from "@/components/LoadingScreen";
 import PageTransition from "@/components/PageTransition";
 import { site } from "@/data/site";
@@ -59,7 +58,6 @@ export default function RootLayout({
       <body className={`${display.variable} ${sans.variable} font-sans`}>
         <ThemeProvider>
           <LoadingScreen />
-          <CustomCursor />
           <Navbar />
           <main id="main-content">
             <PageTransition>{children}</PageTransition>

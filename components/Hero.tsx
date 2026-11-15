@@ -19,7 +19,6 @@ const ROLE = site.role;
 // 👉 Mobile and desktop images are separate. Put them in /public/images/hero/
 const SLIDES = [
   {
-    mobile: "/images/hero/hero1.png",
     desktop: "/images/hero/hero-desktop.jpg", // 👉 add your desktop image with this name
     alt: `${NAME}`,
   },
@@ -81,16 +80,6 @@ export default function Hero() {
               animate={{ scale: 1 }}
               transition={{ duration: (SLIDE_MS + 1500) / 1000, ease: "linear" }}
             >
-              {/* Mobile image (hidden from md and up) */}
-              <Image
-                src={SLIDES[index].mobile}
-                alt={SLIDES[index].alt}
-                fill
-                priority={index === 0}
-                sizes="100vw"
-                className="object-cover md:hidden"
-              />
-
               {/* Desktop image (hidden below md) */}
               <Image
                 src={SLIDES[index].desktop}
