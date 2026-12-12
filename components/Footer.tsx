@@ -5,11 +5,9 @@ import Link from "next/link";
 import { useState } from "react";
 import {
   ArrowUp,
-  Clapperboard,
   Instagram,
-  Linkedin,
   Mail,
-  Palette,
+  Youtube,
 } from "lucide-react";
 import { site } from "@/data/site";
 
@@ -20,9 +18,7 @@ export default function Footer() {
 
   const socials = [
     { label: "Instagram", href: site.social.instagram, Icon: Instagram },
-    { label: "LinkedIn", href: site.social.linkedin, Icon: Linkedin },
-    { label: "Vimeo", href: site.social.vimeo, Icon: Clapperboard },
-    { label: "Behance", href: site.social.behance, Icon: Palette },
+    { label: "YouTube", href: site.social.youtube, Icon: Youtube },
   ];
 
   return (

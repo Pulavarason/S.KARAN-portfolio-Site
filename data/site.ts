@@ -1,35 +1,25 @@
 // ============================================================
 // SITE CONFIGURATION
-// Edit this file to change the artist's name, biography,
-// social links, contact details and SEO metadata.
-// No component code needs to change.
 // ============================================================
 export const site = {
-  name: "Karna",
-  fullName: "S. Karna",
-  role: "Director & Actor",
-  tagline: "Stories shaped by emotion, presence and performance.",
+  name: "Agalya",
+  fullName: "Agalya",
+  role: "Artist · Actress · Creator",
+  tagline: "Bringing memorable characters to life across film and television.",
   statement:
-    "I bring characters to life across short films, series and television.",
-  email: "skarna13111986@gmail.com",
-  phone: "+91 89391 25151",
-  location: "Chennai, India", // not shown in the footer any more
-
-  // Extra profile details (used on About / Contact if you want to show them)
+    "Agalya is a Chennai-based actor with four years of industry experience, working across films, television serials and short films.",
+  email: "agalyaa69@gmail.com",
+  phone: "+91 63858 68489",
+  location: "Chennai, India",
   profile: {
-    age: 39,
-    height: "5'5\"",
     experience: "4 years",
-    education: "MCA",
+    education: "B.Com",
+    hometown: "Salem, Tamil Nadu",
   },
-
   social: {
-    instagram: "https://instagram.com/", // TODO: client's real Instagram
-    linkedin: "https://linkedin.com/", // TODO: client's real LinkedIn
-    vimeo: "https://vimeo.com/", // TODO: or replace with YouTube
-    behance: "https://behance.net/", // TODO: or remove
+    instagram: "https://www.instagram.com/_agalya_sri?bqrl=MWk4bHF2M256OHJidQ%3D%3D&utm_source=qr",
+    youtube: "https://youtube.com/@agalya_sri?si=dX9CEGQyqCVs5YQ7",
   },
-
   nav: [
     { label: "Home", href: "/", index: "01" },
     { label: "About", href: "/about", index: "02" },
@@ -37,43 +27,28 @@ export const site = {
     { label: "Portfolio", href: "/portfolio", index: "04" },
     { label: "Contact", href: "/contact", index: "05" },
   ],
-
   about: {
-    portrait: "/images/about/portrait.svg", // TODO: replace with the client's photo
+    portrait: "/images/hero/hero-mobile.png",
     bio: [
-      "S. Karna is an actor and visual artist with four years of experience in the film and television industry, working across short films, series and television.",
-      "With a Master of Computer Applications (MCA) background, he brings a disciplined, thoughtful approach to every role, and he is drawn to honest, grounded performances.",
-      "Today he continues to collaborate with directors, production houses and independent filmmakers to tell stories that feel real and stay with the audience.",
+      "Agalya is an actor with four years of experience in the film and television industry. Her screen work includes films, serials and short films.",
+      "Her film credits include Vishwanath and Sons, where she played Merry, and Adiyalam, in which she played the second lead. On television, she has appeared in Anna, Budget Kudumbam and Mali.",
+      "Agalya is based in Chennai, is originally from Salem, and holds a Bachelor of Commerce degree.",
     ],
     philosophy:
-      "\"A good performance is not about showing emotion. It is about living the moment so truthfully that the audience forgets it is acting.\"",
-    disciplines: [
-      "Acting",
-      "Short Films",
-      "Series",
-      "Television",
-      "Photography",
-    ],
-    // TODO: replace with the client's real achievements
+      "Every character offers a new perspective and a chance to connect with an audience.",
+    disciplines: ["Film", "Television Serials", "Short Films"],
     achievements: [
-      { year: "2026", text: "Added: your latest project or award" },
-      { year: "2024", text: "Added: a notable role or release" },
-      { year: "2022", text: "Began professional acting career" },
+      { year: "Film", text: "Vishwanath and Sons — Merry" },
+      { year: "Film", text: "Adiyalam — Second lead" },
+      { year: "Television", text: "Anna — Negative character; Budget Kudumbam and Mali — Sister characters" },
     ],
-    // TODO: replace with real collaborators / production houses
-    collaborations: [
-      "Production House One",
-      "Production House Two",
-      "Director Name",
-      "Studio Name",
-    ],
-    quote: "\"Every role is a chance to tell someone's truth.\"",
+    collaborations: ["Vishwanath and Sons", "Adiyalam", "Anna", "Budget Kudumbam", "Mali"],
+    quote: "Four years of bringing stories and characters to the screen.",
   },
-
   seo: {
-    title: "S. Karna — Actor & Artist",
+    title: "Agalya — Actor",
     description:
-      "The work of S. Karna, an actor and artist with four years of experience across short films, series and television.",
+      "Meet Agalya, a Chennai-based actor with four years of experience across films, television serials and short films.",
     url: "https://yourdomain.com", // TODO: replace with the real domain
     ogImage: "/images/hero/hero-01.svg",
   },

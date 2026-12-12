@@ -14,7 +14,7 @@ import Reveal from "./Reveal";
 
 const ease = [0.65, 0, 0.35, 1] as const;
 
-const QUOTE = "I look for the quiet moment just before the light changes, and I wait there.";
+const QUOTE = "Every character offers a new perspective and a chance to connect with an audience.";
 
 export default function IntroSections() {
   const ref = useRef<HTMLElement>(null);
@@ -69,8 +69,7 @@ export default function IntroSections() {
             <div className="mt-10">
               <Reveal delay={0.1}>
                 <p className="font-sans text-sm leading-relaxed text-[var(--text-muted)]">
-                  Working between cinema, photography and installation — based
-                  in {site.location}.
+                  Actor based in {site.location}, originally from {site.profile.hometown}.
                 </p>
               </Reveal>
 

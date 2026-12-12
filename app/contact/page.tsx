@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Instagram, Linkedin } from "lucide-react";
+import { Instagram } from "lucide-react";
 import Reveal from "@/components/Reveal";
 import ContactForm from "@/components/ContactForm";
 import { site } from "@/data/site";
@@ -74,29 +74,12 @@ export default function ContactPage() {
               <Instagram size={16} strokeWidth={1.5} />
             </a>
             <a
-              href={site.social.linkedin}
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label="LinkedIn"
-              className="flex h-10 w-10 items-center justify-center rounded-full border border-[var(--line)] transition-colors hover:border-[var(--text)]"
-            >
-              <Linkedin size={16} strokeWidth={1.5} />
-            </a>
-            <a
-              href={site.social.vimeo}
+              href={site.social.youtube}
               target="_blank"
               rel="noopener noreferrer"
               className="flex h-10 items-center justify-center rounded-full border border-[var(--line)] px-4 font-sans text-xs uppercase tracking-widest2 transition-colors hover:border-[var(--text)]"
             >
-              Vimeo
-            </a>
-            <a
-              href={site.social.behance}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="flex h-10 items-center justify-center rounded-full border border-[var(--line)] px-4 font-sans text-xs uppercase tracking-widest2 transition-colors hover:border-[var(--text)]"
-            >
-              Behance
+              YouTube
             </a>
           </div>
         </div>

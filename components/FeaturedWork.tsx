@@ -136,7 +136,7 @@ export default function FeaturedWork({ projects }: { projects: Project[] }) {
                     </h3>
                     <div className="mt-3 flex items-center justify-between gap-4">
                       <p className="font-sans text-xs text-bone/75">
-                        {project.year} &middot; {project.role} &middot;{" "}
+                        {project.role} &middot;{" "}
                         {project.category}
                       </p>
                       <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-bone/40 text-bone transition-colors duration-300 group-hover:bg-bone group-hover:text-[#1a1530]">
@@ -175,7 +175,7 @@ export default function FeaturedWork({ projects }: { projects: Project[] }) {
                 </div>
                 <div className="min-w-0 flex-1">
                   <p className="font-sans text-xs text-[var(--text-muted)]">
-                    {project.number} &middot; {project.year}
+                    {project.number}
                   </p>
                   <h3 className="truncate font-display text-lg text-[var(--text)]">
                     {project.title}

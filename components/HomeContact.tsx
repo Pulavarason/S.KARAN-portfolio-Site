@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { Instagram, Linkedin, Mail, MapPin, Phone } from "lucide-react";
+import { Instagram, Mail, MapPin, Phone } from "lucide-react";
 import ContactForm from "./ContactForm";
 import Reveal from "./Reveal";
 import { site } from "@/data/site";
@@ -107,29 +107,12 @@ export default function HomeContact() {
               <Instagram size={15} strokeWidth={1.5} />
             </a>
             <a
-              href={site.social.linkedin}
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label="LinkedIn"
-              className={round}
-            >
-              <Linkedin size={15} strokeWidth={1.5} />
-            </a>
-            <a
-              href={site.social.vimeo}
+              href={site.social.youtube}
               target="_blank"
               rel="noopener noreferrer"
               className={pill}
             >
-              Vimeo
-            </a>
-            <a
-              href={site.social.behance}
-              target="_blank"
-              rel="noopener noreferrer"
-              className={pill}
-            >
-              Behance
+              YouTube
             </a>
           </Reveal>
         </div>

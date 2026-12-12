@@ -57,7 +57,7 @@ export default function AboutPage() {
                 fill
                 priority
                 sizes="(min-width: 768px) 40vw, 100vw"
-                className="object-cover transition-transform duration-700 group-hover:scale-105"
+                className="object-cover object-[center_20%] transition-transform duration-700 group-hover:scale-105"
               />
               <div
                 aria-hidden
@@ -136,7 +136,7 @@ export default function AboutPage() {
       <section className="section-pad relative border-t border-[var(--line)] py-16 md:py-20">
         <Reveal>
           <p className="mb-10 font-sans text-[11px] uppercase tracking-widest2 text-[var(--text-muted)]">
-            Selected Achievements
+            Selected Screen Credits
           </p>
         </Reveal>
         <div className="relative ml-2 border-l border-[var(--line)] pl-8 md:ml-4 md:pl-12">

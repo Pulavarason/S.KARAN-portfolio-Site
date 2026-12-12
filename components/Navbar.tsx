@@ -5,11 +5,9 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 import {
-  Clapperboard,
   Instagram,
-  Linkedin,
   Menu,
-  Palette,
+  Youtube,
   X,
 } from "lucide-react";
 import { site } from "@/data/site";
@@ -19,9 +17,7 @@ const ease = [0.65, 0, 0.35, 1] as const;
 
 const socials = [
   { label: "Instagram", href: site.social.instagram, Icon: Instagram },
-  { label: "LinkedIn", href: site.social.linkedin, Icon: Linkedin },
-  { label: "Vimeo", href: site.social.vimeo, Icon: Clapperboard },
-  { label: "Behance", href: site.social.behance, Icon: Palette },
+  { label: "YouTube", href: site.social.youtube, Icon: Youtube },
 ];
 
 export default function Navbar() {

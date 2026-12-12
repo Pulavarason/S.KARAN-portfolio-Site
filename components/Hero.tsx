@@ -14,12 +14,12 @@ import { site } from "@/data/site";
 import MagneticButton from "./MagneticButton";
 
 const NAME = site.fullName;
-const ROLE = site.role;
+const HOME_ROLES = ["Artist", "Actress", "Creator"];
 
-// 👉 Mobile and desktop images are separate. Put them in /public/images/hero/
+// Mobile and desktop images are separate. Put them in /public/images/hero/
 const SLIDES = [
   {
-    desktop: "/images/hero/hero-desktop.jpg", // 👉 add your desktop image with this name
+    desktop: "/images/hero/hero-desktop.jpg",
     alt: `${NAME}`,
   },
 ];
@@ -31,6 +31,7 @@ export default function Hero() {
   const ref = useRef<HTMLElement>(null);
   const reduce = useReducedMotion();
   const [index, setIndex] = useState(0);
+  const [roleIndex, setRoleIndex] = useState(0);
 
   // Auto-advance every 5s. Depends on `index` so clicking a bar restarts the timer.
   useEffect(() => {
@@ -40,6 +41,14 @@ export default function Hero() {
     );
     return () => clearTimeout(id);
   }, [index]);
+
+  useEffect(() => {
+    const id = setInterval(
+      () => setRoleIndex((current) => (current + 1) % HOME_ROLES.length),
+      2200
+    );
+    return () => clearInterval(id);
+  }, []);
 
   const { scrollYProgress } = useScroll({
     target: ref,
@@ -61,6 +70,15 @@ export default function Hero() {
         style={{ scale: imageScale, y: imageY }}
         className="absolute inset-0"
       >
+        <Image
+          src="/images/hero/hero-mobile.png"
+          alt={`${NAME} portrait`}
+          fill
+          priority
+          sizes="100vw"
+          className="object-cover object-center md:hidden"
+        />
+        <div className="absolute inset-0 bg-gradient-to-b from-black/25 via-black/10 to-[#1a1530]/80 md:hidden" />
         <AnimatePresence initial={false}>
           <motion.div
             key={index}
@@ -80,7 +98,6 @@ export default function Hero() {
               animate={{ scale: 1 }}
               transition={{ duration: (SLIDE_MS + 1500) / 1000, ease: "linear" }}
             >
-              {/* Desktop image (hidden below md) */}
               <Image
                 src={SLIDES[index].desktop}
                 alt={SLIDES[index].alt}
@@ -114,9 +131,18 @@ export default function Hero() {
           className="flex items-center gap-3"
         >
           <span className="h-px w-8 bg-bone/60 md:w-14" />
-          <span className="font-sans text-xs font-medium tracking-wide text-bone/90 md:text-base">
-            {ROLE}
-          </span>
+          <AnimatePresence mode="wait" initial={false}>
+            <motion.span
+              key={HOME_ROLES[roleIndex]}
+              initial={{ opacity: 0, y: 8 }}
+              animate={{ opacity: 1, y: 0 }}
+              exit={{ opacity: 0, y: -8 }}
+              transition={{ duration: 0.35, ease }}
+              className="font-sans text-xs font-medium tracking-wide text-bone/90 md:text-base"
+            >
+              {HOME_ROLES[roleIndex]}
+            </motion.span>
+          </AnimatePresence>
         </motion.div>
 
         {/* Name: rises out of a mask */}

@@ -37,7 +37,7 @@ export default function ProjectPage({ params }: Props) {
   const { prev, next } = getAdjacentProjects(project.slug);
 
   const meta = [
-    ["Year", project.year],
+    ...(project.year ? [["Year", project.year]] : []),
     ["Role", project.role],
     ["Client", project.client],
     ["Category", project.category],

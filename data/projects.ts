@@ -1,9 +1,5 @@
-// ============================================================
-// PORTFOLIO PROJECTS
-// Add, remove or edit projects here. Each project automatically
-// gets a page at /portfolio/[slug].
-// ============================================================
-
+// Agalya's screen credits. Replace the placeholder artwork with production
+// stills or approved photos when they are provided.
 export type Project = {
   slug: string;
   number: string;
@@ -18,95 +14,75 @@ export type Project = {
   credits: { label: string; name: string }[];
 };
 
+const placeholderImages = (number: string) => ({
+  heroImage: `/images/projects/project-${number}-hero.svg`,
+  images: [
+    `/images/projects/project-${number}-a.svg`,
+    `/images/projects/project-${number}-b.svg`,
+    `/images/projects/project-${number}-c.svg`,
+  ],
+});
+
 export const projects: Project[] = [
   {
-    slug: "the-last-light",
+    slug: "vishwanath-and-sons",
     number: "01",
-    title: "The Last Light",
-    year: "2026",
-    role: "Director / Artist",
-    client: "Maison Lumière",
-    category: "Fashion Film",
-    description:
-      "A meditation on the golden hour, shot over three evenings on the Atlantic coast. The film follows a single dancer as daylight dissolves into dusk, exploring the fragile boundary between presence and disappearance.",
-    heroImage: "/images/projects/project-01-hero.svg",
-    images: [
-      "/images/projects/project-01-a.svg",
-      "/images/projects/project-01-b.svg",
-      "/images/projects/project-01-c.svg",
-    ],
-    credits: [
-      { label: "Director", name: "Alexander Voss" },
-      { label: "Cinematography", name: "Alexander Voss" },
-      { label: "Production", name: "Northbound Films" },
-      { label: "Choreography", name: "Inès Marchal" },
-    ],
+    title: "Vishwanath and Sons",
+    year: "",
+    role: "Merry",
+    client: "Film",
+    category: "Movie",
+    description: "Agalya appears as Merry in the film Vishwanath and Sons.",
+    ...placeholderImages("01"),
+    credits: [{ label: "Character", name: "Merry" }],
   },
   {
-    slug: "still-water",
+    slug: "adiyalam",
     number: "02",
-    title: "Still Water",
-    year: "2025",
-    role: "Director",
-    client: "Atlas Magazine",
-    category: "Documentary",
-    description:
-      "A short documentary portrait of the last lighthouse keepers of the Brittany coast — a study of solitude, ritual and the quiet dignity of obsolete work.",
-    heroImage: "/images/projects/project-02-hero.svg",
-    images: [
-      "/images/projects/project-02-a.svg",
-      "/images/projects/project-02-b.svg",
-      "/images/projects/project-02-c.svg",
-    ],
-    credits: [
-      { label: "Director", name: "Alexander Voss" },
-      { label: "Editor", name: "Camille Roy" },
-      { label: "Sound Design", name: "Studio Noir" },
-    ],
+    title: "Adiyalam",
+    year: "",
+    role: "Second lead",
+    client: "Film",
+    category: "Movie",
+    description: "Agalya plays the second lead in Adiyalam.",
+    ...placeholderImages("02"),
+    credits: [{ label: "Role", name: "Second lead" }],
   },
   {
-    slug: "interior-weather",
+    slug: "anna",
     number: "03",
-    title: "Interior Weather",
-    year: "2024",
-    role: "Artist / Director",
-    client: "Galerie Nord",
-    category: "Installation",
-    description:
-      "A three-channel video installation exploring the emotional climates of domestic space — light moving through empty rooms as a proxy for memory.",
-    heroImage: "/images/projects/project-03-hero.svg",
-    images: [
-      "/images/projects/project-03-a.svg",
-      "/images/projects/project-03-b.svg",
-      "/images/projects/project-03-c.svg",
-    ],
-    credits: [
-      { label: "Artist", name: "Alexander Voss" },
-      { label: "Curator", name: "The Grey Room Gallery" },
-      { label: "Technical Production", name: "Studio Noir" },
-    ],
+    title: "Anna",
+    year: "",
+    role: "Negative character",
+    client: "Television",
+    category: "Serial",
+    description: "Agalya plays a negative character in the serial Anna.",
+    ...placeholderImages("03"),
+    credits: [{ label: "Character type", name: "Negative character" }],
   },
   {
-    slug: "north-of-here",
+    slug: "budget-kudumbam",
     number: "04",
-    title: "North of Here",
-    year: "2023",
-    role: "Director / Cinematographer",
-    client: "Independent",
-    category: "Short Film",
-    description:
-      "A wordless short film shot across the fjords of northern Norway, following two strangers whose paths cross in a landscape too vast for language.",
-    heroImage: "/images/projects/project-04-hero.svg",
-    images: [
-      "/images/projects/project-04-a.svg",
-      "/images/projects/project-04-b.svg",
-      "/images/projects/project-04-c.svg",
-    ],
-    credits: [
-      { label: "Director", name: "Alexander Voss" },
-      { label: "Cinematography", name: "Alexander Voss" },
-      { label: "Producer", name: "Elin Haugen" },
-    ],
+    title: "Budget Kudumbam",
+    year: "",
+    role: "Sister character",
+    client: "Television",
+    category: "Serial",
+    description: "Agalya appears as a sister character in Budget Kudumbam.",
+    ...placeholderImages("04"),
+    credits: [{ label: "Character", name: "Sister" }],
+  },
+  {
+    slug: "mali",
+    number: "05",
+    title: "Mali",
+    year: "",
+    role: "Sister character",
+    client: "Television",
+    category: "Serial",
+    description: "Agalya appears as a sister character in Mali.",
+    ...placeholderImages("01"),
+    credits: [{ label: "Character", name: "Sister" }],
   },
 ];
 
