@@ -28,7 +28,7 @@ export const site = {
     { label: "Contact", href: "/contact", index: "05" },
   ],
   about: {
-    portrait: "/images/hero/hero-mobile.png",
+    portrait: "/images/about/about.png",
     bio: [
       "Agalya is an actor with four years of experience in the film and television industry. Her screen work includes films, serials and short films.",
       "Her film credits include Vishwanath and Sons, where she played Merry, and Adiyalam, in which she played the second lead. On television, she has appeared in Anna, Budget Kudumbam and Mali.",
