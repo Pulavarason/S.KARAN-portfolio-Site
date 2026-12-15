@@ -7,7 +7,7 @@ export const site = {
   role: "Artist · Actress · Creator",
   tagline: "Bringing memorable characters to life across film and television.",
   statement:
-    "Agalya is a Chennai-based actor with four years of industry experience, working across films, television serials and short films.",
+    "Agalya is a Chennai-based actor with three years of industry experience, working across films, television serials and short films.",
   email: "agalyaa69@gmail.com",
   phone: "+91 63858 68489",
   location: "Chennai, India",
@@ -30,7 +30,7 @@ export const site = {
   about: {
     portrait: "/images/about/about.png",
     bio: [
-      "Agalya is an actor with four years of experience in the film and television industry. Her screen work includes films, serials and short films.",
+      "Agalya is an actor with three years of experience in the film and television industry. Her screen work includes films, serials and short films.",
       "Her film credits include Vishwanath and Sons, where she played Merry, and Adiyalam, in which she played the second lead. On television, she has appeared in Anna, Budget Kudumbam and Mali.",
       "Agalya is based in Chennai, is originally from Salem, and holds a Bachelor of Commerce degree.",
     ],
@@ -43,12 +43,12 @@ export const site = {
       { year: "Television", text: "Anna — Negative character; Budget Kudumbam and Mali — Sister characters" },
     ],
     collaborations: ["Vishwanath and Sons", "Adiyalam", "Anna", "Budget Kudumbam", "Mali"],
-    quote: "Four years of bringing stories and characters to the screen.",
+    quote: "Three years of bringing stories and characters to the screen.",
   },
   seo: {
     title: "Agalya — Actor",
     description:
-      "Meet Agalya, a Chennai-based actor with four years of experience across films, television serials and short films.",
+      "Meet Agalya, a Chennai-based actor with three years of experience across films, television serials and short films.",
     url: "https://yourdomain.com", // TODO: replace with the real domain
     ogImage: "/images/hero/hero-01.svg",
   },

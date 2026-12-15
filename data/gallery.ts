@@ -7,7 +7,7 @@
 export type GalleryCategory =
   | "Traditional"
   | "Casual"
-  | "Modern";
+  | "Behind the Scenes";
 
 export type GalleryImage = {
   id: string;
@@ -114,7 +114,7 @@ export const galleryImages: GalleryImage[] = [
     id: "vishwanath-set-01",
     src: "/images/gallery/vishwanath-set-01.jpeg",
     title: "Vishwanath Sons · On Set",
-    category: "Modern",
+    category: "Behind the Scenes",
     year: "2025",
     description: "Agalya on the shooting set of Vishwanath Sons.",
     orientation: "square",
@@ -123,7 +123,7 @@ export const galleryImages: GalleryImage[] = [
     id: "vishwanath-set-02",
     src: "/images/gallery/vishwanath-set-02.jpeg",
     title: "Vishwanath Sons · Scene",
-    category: "Modern",
+    category: "Behind the Scenes",
     year: "2025",
     description: "A still from Vishwanath Sons.",
     orientation: "landscape",
@@ -132,7 +132,7 @@ export const galleryImages: GalleryImage[] = [
     id: "vishwanath-set-03",
     src: "/images/gallery/vishwanath-set-03.jpeg",
     title: "Vishwanath Sons · Scene",
-    category: "Modern",
+    category: "Behind the Scenes",
     year: "2025",
     description: "A still from Vishwanath Sons.",
     orientation: "portrait",
@@ -141,7 +141,7 @@ export const galleryImages: GalleryImage[] = [
     id: "vishwanath-set-04",
     src: "/images/gallery/vishwanath-set-04.jpeg",
     title: "Vishwanath Sons · On Set",
-    category: "Modern",
+    category: "Behind the Scenes",
     year: "2025",
     description: "Agalya on the shooting set of Vishwanath Sons.",
     orientation: "portrait",
@@ -152,5 +152,5 @@ export const galleryCategories: (GalleryCategory | "All")[] = [
   "All",
   "Traditional",
   "Casual",
-  "Modern",
+  "Behind the Scenes",
 ];
