@@ -170,18 +170,18 @@ phone: "+1 (000) 000-0000",
 location: "City, Country",
 ```
 
-The contact form (`components/ContactForm.tsx`) validates on submit and
-shows a confirmation message — it does not send data anywhere by default,
-since no backend is included. To wire it up, replace the `handleSubmit`
-function's success branch with a call to your email service, form backend
-(e.g. Formspree, Resend) or API route.
+The contact form (`components/ContactForm.tsx`) submits messages through
+Web3Forms. Set `NEXT_PUBLIC_WEB3FORMS_ACCESS_KEY` in `.env.local` for local
+development; use `.env.example` as a template. Add the same variable in Vercel
+for Production, Preview, and Development, then redeploy after changing it.
 
 ## 11. Deploying to Vercel
 
 1. Push this project to a GitHub/GitLab/Bitbucket repository.
 2. Go to [vercel.com/new](https://vercel.com/new) and import the repository.
-3. Framework preset: **Next.js** (auto-detected). No environment variables
-   are required for the default build.
+3. Framework preset: **Next.js** (auto-detected). Add
+   `NEXT_PUBLIC_WEB3FORMS_ACCESS_KEY` with your Web3Forms access key in the
+   project's Environment Variables settings.
 4. Click **Deploy**.
 
 Or from the CLI:

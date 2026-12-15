@@ -16,6 +16,8 @@ export default function ContactForm() {
   });
   const [errors, setErrors] = useState<Errors>({});
   const [submitted, setSubmitted] = useState(false);
+  const [submitting, setSubmitting] = useState(false);
+  const [submitError, setSubmitError] = useState("");
 
   function validate() {
     const next: Errors = {};
@@ -31,10 +33,41 @@ export default function ContactForm() {
     return Object.keys(next).length === 0;
   }
 
-  function handleSubmit(e: FormEvent) {
+  async function handleSubmit(e: FormEvent) {
     e.preventDefault();
-    if (validate()) {
+    if (!validate()) return;
+
+    const accessKey = process.env.NEXT_PUBLIC_WEB3FORMS_ACCESS_KEY;
+    if (!accessKey) {
+      setSubmitError("The contact form is not configured yet. Please try again later.");
+      return;
+    }
+
+    setSubmitting(true);
+    setSubmitError("");
+    try {
+      const response = await fetch("https://api.web3forms.com/submit", {
+        method: "POST",
+        headers: { "Content-Type": "application/json", Accept: "application/json" },
+        body: JSON.stringify({
+          access_key: accessKey,
+          name: values.name,
+          email: values.email,
+          project_type: values.projectType,
+          message: values.message,
+          subject: `Portfolio enquiry — ${values.projectType}`,
+          from_name: "Agalya Portfolio",
+        }),
+      });
+      const result = await response.json();
+      if (!response.ok || !result.success) {
+        throw new Error("Web3Forms submission failed");
+      }
       setSubmitted(true);
+    } catch {
+      setSubmitError("Your message could not be sent. Please try again in a moment.");
+    } finally {
+      setSubmitting(false);
     }
   }
 
@@ -154,10 +187,16 @@ export default function ContactForm() {
 
       <button
         type="submit"
-        className="mt-4 self-start rounded-full bg-[var(--text)] px-8 py-4 font-sans text-xs uppercase tracking-widest2 text-[var(--bg)] transition-opacity hover:opacity-85"
+        disabled={submitting}
+        className="mt-4 self-start rounded-full bg-[var(--accent)] px-8 py-4 font-sans text-xs uppercase tracking-widest2 text-white transition-colors hover:bg-[var(--accent-hover)] disabled:cursor-wait disabled:opacity-70"
       >
-        Send Message
+        {submitting ? "Sending…" : "Send Message"}
       </button>
+      {submitError && (
+        <p role="alert" className="font-sans text-sm text-red-500">
+          {submitError}
+        </p>
+      )}
     </form>
   );
 }
