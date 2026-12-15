@@ -11,23 +11,28 @@ const config: Config = {
     extend: {
       colors: {
         ink: {
-          DEFAULT: "#080808",
-          soft: "#111111",
-          line: "#232323",
+          DEFAULT: "#211B35",
+          soft: "#211B35",
+          line: "#3B3157",
         },
         bone: {
-          DEFAULT: "#F5F5F0",
-          soft: "#EDEDE6",
-          muted: "#A8A69E",
+          DEFAULT: "#F3F0FF",
+          soft: "#EBE6FB",
+          muted: "#C4B5FD",
         },
         ivory: {
-          DEFAULT: "#F6F3EC",
-          soft: "#EFEBE1",
-          line: "#DCD6C7",
+          DEFAULT: "#F3F0FF",
+          soft: "#EBE6FB",
+          line: "#D9D1EF",
         },
         charcoal: {
-          DEFAULT: "#211F1C",
-          muted: "#6E6A62",
+          DEFAULT: "#211B35",
+          muted: "#6F6788",
+        },
+        accent: {
+          DEFAULT: "var(--accent)",
+          secondary: "var(--accent-secondary)",
+          hover: "var(--accent-hover)",
         },
       },
       fontFamily: {

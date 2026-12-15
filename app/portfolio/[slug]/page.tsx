@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import Link from "next/link";
 import Image from "next/image";
-import { ArrowLeft, ArrowRight } from "lucide-react";
+import { ArrowLeft, ArrowRight, Play } from "lucide-react";
 import Reveal from "@/components/Reveal";
 import { getAdjacentProjects, getProjectBySlug, projects } from "@/data/projects";
 import { site } from "@/data/site";
@@ -104,28 +104,66 @@ export default function ProjectPage({ params }: Props) {
         </Reveal>
       </section>
 
+      {project.videos && project.videos.length > 0 && (
+        <section className="section-pad pb-12 md:pb-16">
+          <p className="mb-6 font-sans text-[11px] uppercase tracking-widest2 text-[var(--text-muted)]">
+            Watch
+          </p>
+          <div className="grid grid-cols-1 gap-5 md:grid-cols-2">
+            {project.videos.map((video) => (
+              <Link
+                key={video.url}
+                href={video.url}
+                target="_blank"
+                rel="noreferrer"
+                aria-label={`Watch ${video.title}`}
+                className={`group relative block overflow-hidden bg-[var(--bg-soft)] ${video.aspect === "vertical" ? "mx-auto aspect-[4/5] w-full max-w-sm md:col-span-2" : "aspect-video"}`}
+              >
+                <Image
+                  src={video.previewImage}
+                  alt={video.title}
+                  fill
+                  sizes={video.aspect === "vertical" ? "(min-width: 768px) 384px, 90vw" : "(min-width: 768px) 45vw, 90vw"}
+                  className="object-cover transition-transform duration-700 group-hover:scale-[1.03]"
+                />
+                <span className="absolute inset-0 flex items-center justify-center bg-[#211b35]/15 transition-colors group-hover:bg-[#211b35]/35">
+                  <span className="flex h-14 w-14 items-center justify-center rounded-full border border-white/70 bg-[#211b35]/50 text-white transition-transform group-hover:scale-110">
+                    <Play size={19} fill="currentColor" />
+                  </span>
+                </span>
+                <span className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-[#211b35]/90 to-transparent px-4 pb-4 pt-10 font-sans text-xs text-white">
+                  {video.title}
+                </span>
+              </Link>
+            ))}
+          </div>
+        </section>
+      )}
+
       {/* Supporting images */}
-      <section className="section-pad pb-16 md:pb-24">
-        <p className="mb-6 font-sans text-[11px] uppercase tracking-widest2 text-[var(--text-muted)]">
-          Selected frames
-        </p>
-        <div className="grid grid-cols-2 gap-3 md:gap-5 lg:grid-cols-4">
-          {project.images.map((img, i) => (
-            <div
-              key={img}
-              className="relative aspect-[4/5] overflow-hidden bg-[var(--bg-soft)]"
-            >
-              <Image
-                src={img}
-                alt={`${project.title} — image ${i + 1}`}
-                fill
-                sizes="(min-width: 1024px) 22vw, (min-width: 768px) 45vw, 48vw"
-                className="object-contain"
-              />
-            </div>
-          ))}
-        </div>
-      </section>
+      {project.images.length > 0 && (
+        <section className="section-pad pb-16 md:pb-24">
+          <p className="mb-6 font-sans text-[11px] uppercase tracking-widest2 text-[var(--text-muted)]">
+            Selected frames
+          </p>
+          <div className="grid grid-cols-2 gap-3 md:gap-5 lg:grid-cols-4">
+            {project.images.map((img, i) => (
+              <div
+                key={img}
+                className="relative aspect-[4/5] overflow-hidden bg-[var(--bg-soft)]"
+              >
+                <Image
+                  src={img}
+                  alt={`${project.title} — image ${i + 1}`}
+                  fill
+                  sizes="(min-width: 1024px) 22vw, (min-width: 768px) 45vw, 48vw"
+                  className="object-contain"
+                />
+              </div>
+            ))}
+          </div>
+        </section>
+      )}
 
       {/* Credits */}
       <section className="section-pad border-t border-[var(--line)] py-16 md:py-20">

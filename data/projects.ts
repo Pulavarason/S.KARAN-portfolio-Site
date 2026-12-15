@@ -11,6 +11,12 @@ export type Project = {
   description: string;
   heroImage: string;
   images: string[];
+  videos?: {
+    title: string;
+    url: string;
+    previewImage: string;
+    aspect: "wide" | "vertical";
+  }[];
   credits: { label: string; name: string }[];
 };
 
@@ -50,7 +56,7 @@ export const projects: Project[] = [
     role: "Second lead",
     client: "Film",
     category: "Movie",
-    description: "Agalya plays the second lead in Adiyalam.",
+    description: "Agalya plays the second lead in the upcoming film Adiyalam.",
     ...placeholderImages("02"),
     credits: [{ label: "Role", name: "Second lead" }],
   },
@@ -63,7 +69,22 @@ export const projects: Project[] = [
     client: "Television",
     category: "Serial",
     description: "Agalya plays a negative character in the serial Anna.",
-    ...placeholderImages("03"),
+    heroImage: "/images/projects/anna-preview-01.png",
+    images: [],
+    videos: [
+      {
+        title: "Anna serial promo",
+        url: "https://youtu.be/mBvvCg5SiH4?si=ogCzh6Tz5RNrqMGc",
+        previewImage: "/images/projects/anna-preview-01.png",
+        aspect: "wide",
+      },
+      {
+        title: "Anna | Ep - 809",
+        url: "https://youtu.be/l6S_lC1gSRI?si=OSY5jgYXjglKR5m3",
+        previewImage: "/images/projects/anna-preview-02.png",
+        aspect: "wide",
+      },
+    ],
     credits: [{ label: "Character type", name: "Negative character" }],
   },
   {
@@ -75,7 +96,16 @@ export const projects: Project[] = [
     client: "Television",
     category: "Serial",
     description: "Agalya appears as a sister character in Budget Kudumbam.",
-    ...placeholderImages("04"),
+    heroImage: "/images/projects/budget-kudumbam-preview.png",
+    images: [],
+    videos: [
+      {
+        title: "Budget Kudumbam promo",
+        url: "https://youtu.be/rLn1OaBCVls?si=xT1HE0UCfz5Mpt1Z",
+        previewImage: "/images/projects/budget-kudumbam-preview.png",
+        aspect: "wide",
+      },
+    ],
     credits: [{ label: "Character", name: "Sister" }],
   },
   {
@@ -89,6 +119,27 @@ export const projects: Project[] = [
     description: "Agalya appears as a sister character in Mali.",
     ...placeholderImages("01"),
     credits: [{ label: "Character", name: "Sister" }],
+  },
+  {
+    slug: "magalir-mattum",
+    number: "06",
+    title: "Magalir Mattum",
+    year: "",
+    role: "Actor",
+    client: "Vertical series",
+    category: "Vertical Series",
+    description: "Agalya appears in the vertical series Magalir Mattum.",
+    heroImage: "/images/projects/magalir-mattum-preview.png",
+    images: [],
+    videos: [
+      {
+        title: "Magalir Mattum vertical series",
+        url: "https://www.instagram.com/reel/DeZObMpJ7Fg/?evlk=OXM4NzdvOGZsN3M5",
+        previewImage: "/images/projects/magalir-mattum-preview.png",
+        aspect: "vertical",
+      },
+    ],
+    credits: [{ label: "Format", name: "Vertical series" }],
   },
 ];
 

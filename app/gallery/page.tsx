@@ -18,7 +18,7 @@ export default function GalleryPage() {
         className="pointer-events-none absolute -right-32 top-10 h-[30rem] w-[30rem] rounded-full opacity-30 blur-3xl"
         style={{
           background:
-            "radial-gradient(circle at center, #3a2c6b 0%, #1a1530 45%, transparent 70%)",
+            "radial-gradient(circle at center, rgba(169,149,255,0.48) 0%, #211b35 45%, transparent 70%)",
         }}
       />
 

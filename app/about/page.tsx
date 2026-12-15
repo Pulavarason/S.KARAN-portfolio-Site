@@ -63,7 +63,7 @@ export default function AboutPage() {
                   { value: site.profile.experience, label: "Experience" },
                 ].map((item) => (
                   <div key={item.label} className="px-2 first:pl-0">
-                    <p className="font-display text-xl text-[var(--text)] md:text-2xl">{item.value}</p>
+                    <p className="font-display text-xl text-[var(--accent)] md:text-2xl">{item.value}</p>
                     <p className="mt-1 font-sans text-[9px] uppercase tracking-[0.2em] text-[var(--text-muted)] md:text-[10px]">{item.label}</p>
                   </div>
                 ))}
@@ -84,7 +84,7 @@ export default function AboutPage() {
 
           <div className="flex flex-col justify-center md:py-8">
             <Reveal>
-              <p className="mb-5 font-sans text-[10px] uppercase tracking-[0.26em] text-[var(--text-muted)]">About the artist</p>
+              <p className="mb-5 font-sans text-[10px] uppercase tracking-[0.26em] text-[var(--accent)]">About the artist</p>
               <h1 className="font-display text-5xl leading-[1.05] text-[var(--text)] md:text-6xl lg:text-7xl">Agalya</h1>
               <p className="mt-4 font-sans text-[11px] uppercase tracking-[0.22em] text-[var(--text-muted)]">{site.role}</p>
             </Reveal>
@@ -99,7 +99,7 @@ export default function AboutPage() {
               <blockquote className="mt-8 border-l border-[var(--line)] pl-5 font-display text-xl leading-relaxed text-[var(--text)] md:text-2xl">{about.philosophy}</blockquote>
             </Reveal>
             <Reveal delay={0.25}>
-              <a href={`mailto:${site.email}`} className="mt-9 inline-flex w-fit border border-[var(--text)] px-7 py-4 font-sans text-[11px] uppercase tracking-[0.2em] text-[var(--text)] transition-colors hover:bg-[var(--text)] hover:text-[var(--bg)]">Work together</a>
+              <a href={`mailto:${site.email}`} className="mt-9 inline-flex w-fit border border-[var(--accent)] px-7 py-4 font-sans text-[11px] uppercase tracking-[0.2em] text-[var(--accent)] transition-colors hover:border-[var(--accent-hover)] hover:bg-[var(--accent-hover)] hover:text-[var(--bg)]">Work together</a>
             </Reveal>
           </div>
         </div>
@@ -108,7 +108,7 @@ export default function AboutPage() {
       <section className="border-t border-[var(--line)] bg-[var(--bg-soft)]/35">
         <div className="section-pad mx-auto max-w-5xl py-16 md:py-24">
           <Reveal>
-            <p className="mb-4 font-sans text-[10px] uppercase tracking-[0.26em] text-[var(--text-muted)]">Experience</p>
+            <p className="mb-4 font-sans text-[10px] uppercase tracking-[0.26em] text-[var(--accent)]">Experience</p>
             <h2 className="font-display text-4xl text-[var(--text)] md:text-5xl">A timeline</h2>
           </Reveal>
           <div className="mt-12 md:mt-16">
@@ -116,7 +116,7 @@ export default function AboutPage() {
               <Reveal key={item.title} delay={i * 0.06}>
                 <article className="grid grid-cols-[5.5rem_1rem_1fr] gap-3 border-b border-[var(--line)] py-6 first:border-t md:grid-cols-[7rem_1rem_1fr] md:gap-5 md:py-8">
                   <p className="font-sans text-xs tracking-wide text-[var(--text-muted)]">{item.period || " "}</p>
-                  <span aria-hidden className="mt-1.5 h-2 w-2 rounded-full bg-[var(--text-muted)]" />
+                  <span aria-hidden className="mt-1.5 h-2 w-2 rounded-full bg-[var(--accent)]" />
                   <div>
                     <h3 className="font-display text-xl text-[var(--text)] md:text-2xl">{item.title}</h3>
                     <p className="mt-2 font-sans text-xs tracking-wide text-[var(--text-muted)]">{item.detail}</p>

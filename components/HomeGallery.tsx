@@ -60,7 +60,7 @@ export default function HomeGallery() {
         className="pointer-events-none absolute left-1/2 top-1/2 h-[28rem] w-[44rem] max-w-full -translate-x-1/2 -translate-y-1/3 rounded-full opacity-30 blur-3xl"
         style={{
           background:
-            "radial-gradient(circle at center, #3a2c6b 0%, #1a1530 45%, transparent 70%)",
+            "radial-gradient(circle at center, rgba(169,149,255,0.48) 0%, #211b35 45%, transparent 70%)",
         }}
       />
 

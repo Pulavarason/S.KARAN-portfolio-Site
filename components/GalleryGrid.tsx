@@ -100,7 +100,7 @@ export default function GalleryGrid() {
                   {isActive && (
                     <motion.span
                       layoutId="gallery-pill"
-                      className="absolute inset-0 rounded-full bg-[var(--text)]"
+                      className="absolute inset-0 rounded-full bg-[var(--accent)]"
                       transition={{ duration: 0.5, ease }}
                     />
                   )}
@@ -154,7 +154,7 @@ export default function GalleryGrid() {
                     />
 
                     {/* indigo wash */}
-                    <div className="absolute inset-0 bg-gradient-to-t from-[#1a1530]/90 via-[#1a1530]/10 to-transparent opacity-0 transition-opacity duration-500 group-hover:opacity-100" />
+                    <div className="absolute inset-0 bg-gradient-to-t from-[#211b35]/90 via-[#211b35]/10 to-transparent opacity-0 transition-opacity duration-500 group-hover:opacity-100" />
 
                     {/* viewfinder frame */}
                     <div className="absolute inset-2 border border-white/0 transition-all duration-500 group-hover:inset-3 group-hover:border-white/35" />

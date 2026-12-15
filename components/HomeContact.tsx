@@ -25,7 +25,7 @@ export default function HomeContact() {
         className="pointer-events-none absolute -left-40 bottom-0 h-[28rem] w-[28rem] rounded-full opacity-25 blur-3xl"
         style={{
           background:
-            "radial-gradient(circle at center, #3a2c6b 0%, #1a1530 45%, transparent 70%)",
+            "radial-gradient(circle at center, rgba(169,149,255,0.48) 0%, #211b35 45%, transparent 70%)",
         }}
       />
 

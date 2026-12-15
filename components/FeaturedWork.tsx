@@ -6,7 +6,6 @@ import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 import { useRef, useState } from "react";
 import type { Project } from "@/data/projects";
-import MagneticButton from "./MagneticButton";
 import Reveal from "./Reveal";
 
 const ease = [0.65, 0, 0.35, 1] as const;
@@ -48,11 +47,6 @@ export default function FeaturedWork({ projects }: { projects: Project[] }) {
             </Reveal>
           </div>
 
-          <Reveal delay={0.15}>
-            <MagneticButton href="/portfolio" variant="outline">
-              View Full Portfolio
-            </MagneticButton>
-          </Reveal>
         </div>
 
         {/* ───────── Desktop: cinematic expanding panels ───────── */}
@@ -100,7 +94,7 @@ export default function FeaturedWork({ projects }: { projects: Project[] }) {
                     }`}
                     style={{
                       background:
-                        "linear-gradient(to top, #1a1530 0%, rgba(26,21,48,0.35) 55%, rgba(42,31,74,0.25) 100%)",
+                        "linear-gradient(to top, #211B35 0%, rgba(33,27,53,0.45) 55%, rgba(112,85,217,0.22) 100%)",
                     }}
                   />
 
@@ -139,7 +133,7 @@ export default function FeaturedWork({ projects }: { projects: Project[] }) {
                         {project.role} &middot;{" "}
                         {project.category}
                       </p>
-                      <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-bone/40 text-bone transition-colors duration-300 group-hover:bg-bone group-hover:text-[#1a1530]">
+                      <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-bone/40 text-bone transition-colors duration-300 group-hover:bg-[var(--accent-secondary)] group-hover:text-[#211b35]">
                         <ArrowUpRight size={16} strokeWidth={1.5} />
                       </span>
                     </div>

@@ -11,6 +11,16 @@ export const metadata: Metadata = {
 };
 
 export default function PortfolioPage() {
+  const mediaItems = projects.flatMap((project) =>
+    (project.videos ?? []).map((video, index) => ({
+      id: `${project.slug}-${index}`,
+      title: video.title,
+      category: project.category,
+      url: video.url,
+      previewImage: video.previewImage,
+    }))
+  );
+
   return (
     <div className="relative overflow-hidden pt-32">
       {/* soft neutral glows */}
@@ -29,14 +39,14 @@ export default function PortfolioPage() {
         <Reveal delay={0.1}>
           <p className="mt-4 flex items-center gap-3 font-sans text-[11px] uppercase tracking-widest2 text-[var(--text-muted)]">
             <span className="h-px w-8 bg-[var(--text-muted)]" />
-            {projects.length} selected projects
+            {mediaItems.length} selected videos
           </p>
         </Reveal>
       </div>
 
       {/* Filter tabs + project grid */}
       <div className="relative mt-12 md:mt-16">
-        <PortfolioGrid projects={projects} />
+        <PortfolioGrid items={mediaItems} />
       </div>
 
       {/* Closing CTA */}

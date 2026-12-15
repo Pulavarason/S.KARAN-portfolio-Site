@@ -3,21 +3,27 @@
 @tailwind utilities;
 
 :root {
-  --bg: #f6f3ec;
-  --bg-soft: #efebe1;
-  --text: #211f1c;
-  --text-muted: #6e6a62;
-  --line: #dcd6c7;
-  --cursor-mix: 33, 31, 28;
+  --bg: #f3f0ff;
+  --bg-soft: #ebe6fb;
+  --text: #211b35;
+  --text-muted: #6f6788;
+  --line: #d9d1ef;
+  --accent: #7055d9;
+  --accent-secondary: #a995ff;
+  --accent-hover: #563bb8;
+  --cursor-mix: 112, 85, 217;
 }
 
 .dark {
-  --bg: #080808;
-  --bg-soft: #111111;
-  --text: #f5f5f0;
-  --text-muted: #a8a69e;
-  --line: #232323;
-  --cursor-mix: 245, 245, 240;
+  --bg: #100d1a;
+  --bg-soft: #211b35;
+  --text: #f3f0ff;
+  --text-muted: #c4b5fd;
+  --line: #3b3157;
+  --accent: #a995ff;
+  --accent-secondary: #c4b5fd;
+  --accent-hover: #c4b5fd;
+  --cursor-mix: 169, 149, 255;
 }
 
 * {
@@ -59,7 +65,7 @@ button:focus-visible,
 input:focus-visible,
 textarea:focus-visible,
 select:focus-visible {
-  outline: 2px solid var(--text);
+  outline: 2px solid var(--accent);
   outline-offset: 3px;
 }
 

@@ -63,7 +63,7 @@ export default function Hero() {
   return (
     <section
       ref={ref}
-      className="relative flex h-[100svh] w-full items-center overflow-hidden bg-[#1a1530] md:items-end"
+      className="relative flex h-[100svh] w-full items-center overflow-hidden bg-[#211b35] md:items-end"
     >
       {/* Background slideshow (scroll parallax on the wrapper) */}
       <motion.div
@@ -71,14 +71,14 @@ export default function Hero() {
         className="absolute inset-0"
       >
         <Image
-          src="/images/hero/hero-mobile.png"
+          src="/images/hero/home-portrait.jpg"
           alt={`${NAME} portrait`}
           fill
           priority
           sizes="100vw"
           className="object-cover object-center md:hidden"
         />
-        <div className="absolute inset-0 bg-gradient-to-b from-black/25 via-black/10 to-[#1a1530]/80 md:hidden" />
+        <div className="absolute inset-0 bg-gradient-to-b from-black/25 via-black/10 to-[#211b35]/80 md:hidden" />
         <AnimatePresence initial={false}>
           <motion.div
             key={index}
@@ -113,9 +113,9 @@ export default function Hero() {
         {/* Readability layers */}
         <motion.div
           style={{ opacity: overlayOpacity }}
-          className="absolute inset-0 bg-[#1a1530]"
+          className="absolute inset-0 bg-[#211b35]"
         />
-        <div className="absolute inset-0 bg-gradient-to-t from-[#1a1530]/80 via-transparent to-[#2a1f4a]/25" />
+        <div className="absolute inset-0 bg-gradient-to-t from-[#211b35]/80 via-transparent to-[#7055d9]/25" />
       </motion.div>
 
       {/* Content: centered on mobile, bottom-left on desktop */}

@@ -12,7 +12,9 @@ import HomeContact from "@/components/HomeContact";
 
 
 export default function HomePage() {
-  const featured = projects.slice(0, 3);
+  const featured = ["vishwanath-and-sons", "budget-kudumbam", "anna"].flatMap(
+    (slug) => projects.filter((project) => project.slug === slug)
+  );
 
   return (
     <>
