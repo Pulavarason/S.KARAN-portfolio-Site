@@ -33,7 +33,13 @@ export const projects: Project[] = [
     client: "Film",
     category: "Movie",
     description: "Agalya appears as Merry in the film Vishwanath and Sons.",
-    ...placeholderImages("01"),
+    heroImage: "/images/projects/vishwanath-sons-banner.png",
+    images: [
+      "/images/gallery/vishwanath-set-01.jpeg",
+      "/images/gallery/vishwanath-set-02.jpeg",
+      "/images/gallery/vishwanath-set-03.jpeg",
+      "/images/gallery/vishwanath-set-04.jpeg",
+    ],
     credits: [{ label: "Character", name: "Merry" }],
   },
   {

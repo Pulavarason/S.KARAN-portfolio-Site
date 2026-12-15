@@ -4,7 +4,6 @@ import Link from "next/link";
 import Image from "next/image";
 import { ArrowLeft, ArrowRight } from "lucide-react";
 import Reveal from "@/components/Reveal";
-import ImageReveal from "@/components/ImageReveal";
 import { getAdjacentProjects, getProjectBySlug, projects } from "@/data/projects";
 import { site } from "@/data/site";
 
@@ -106,24 +105,26 @@ export default function ProjectPage({ params }: Props) {
       </section>
 
       {/* Supporting images */}
-      <section className="section-pad flex flex-col gap-6 pb-16 md:gap-8 md:pb-24">
-        {project.images.map((img, i) => (
-          <div
-            key={img}
-            className="shadow-[0_30px_60px_-20px_rgba(10,8,25,0.55)]"
-          >
-            <ImageReveal
-              src={img}
-              alt={`${project.title} — image ${i + 1}`}
-              wrapperClassName={
-                i % 2 === 0
-                  ? "aspect-[16/9]"
-                  : "aspect-[4/3] md:mx-auto md:w-2/3"
-              }
-              sizes="100vw"
-            />
-          </div>
-        ))}
+      <section className="section-pad pb-16 md:pb-24">
+        <p className="mb-6 font-sans text-[11px] uppercase tracking-widest2 text-[var(--text-muted)]">
+          Selected frames
+        </p>
+        <div className="grid grid-cols-2 gap-3 md:gap-5 lg:grid-cols-4">
+          {project.images.map((img, i) => (
+            <div
+              key={img}
+              className="relative aspect-[4/5] overflow-hidden bg-[var(--bg-soft)]"
+            >
+              <Image
+                src={img}
+                alt={`${project.title} — image ${i + 1}`}
+                fill
+                sizes="(min-width: 1024px) 22vw, (min-width: 768px) 45vw, 48vw"
+                className="object-contain"
+              />
+            </div>
+          ))}
+        </div>
       </section>
 
       {/* Credits */}

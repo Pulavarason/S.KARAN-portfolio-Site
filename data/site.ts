@@ -12,7 +12,7 @@ export const site = {
   phone: "+91 63858 68489",
   location: "Chennai, India",
   profile: {
-    experience: "4 years",
+    experience: "3 years",
     education: "B.Com",
     hometown: "Salem, Tamil Nadu",
   },
