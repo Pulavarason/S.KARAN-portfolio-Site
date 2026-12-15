@@ -59,7 +59,7 @@ export default function AboutPage() {
               <div className="mt-10 grid grid-cols-3 border-y border-[var(--line)] py-5 md:mt-12 md:py-7">
                 {[
                   { value: "24", label: "Age" },
-                  { value: "151cm", label: "Height" },
+                  { value: "155.4 cm", label: "Height" },
                   { value: site.profile.experience, label: "Experience" },
                 ].map((item) => (
                   <div key={item.label} className="px-2 first:pl-0">
