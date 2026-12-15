@@ -141,6 +141,30 @@ export const projects: Project[] = [
     ],
     credits: [{ label: "Format", name: "Vertical series" }],
   },
+  {
+    slug: "laughing-therapy",
+    number: "07",
+    title: "Laughing Therapy",
+    year: "",
+    role: "Actor",
+    client: "Adithya TV",
+    category: "Television Show",
+    description: "Agalya appears in Laughing Therapy, a show on Adithya TV.",
+    heroImage: "/images/projects/laughing-therapy-preview.png",
+    images: [],
+    videos: [
+      {
+        title: "Laughing Therapy — Adithya TV",
+        url: "https://www.instagram.com/reels/DCHEHoTNMEN/",
+        previewImage: "/images/projects/laughing-therapy-preview.png",
+        aspect: "wide",
+      },
+    ],
+    credits: [
+      { label: "Show", name: "Laughing Therapy" },
+      { label: "Network", name: "Adithya TV" },
+    ],
+  },
 ];
 
 export function getProjectBySlug(slug: string) {
